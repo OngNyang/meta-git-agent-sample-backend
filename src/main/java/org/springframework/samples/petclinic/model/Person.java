@@ -35,6 +35,10 @@ public class Person extends BaseEntity {
 	@NotBlank
 	private String lastName;
 
+	@Column(name = "gender")
+	@NotBlank
+	private String gender;
+
 	public String getFirstName() {
 		return this.firstName;
 	}
